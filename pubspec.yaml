@@ -1,0 +1,18 @@
+name: my_flutter_starter
+description: Proyecto base mínimo y moderno para Flutter (Material 3). Listo para clase.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
